@@ -1,0 +1,23 @@
+docs/ANALYTICS_SETUP.md
+  s_cdd6146614a410::t_a502eabc95b292 93
+docs/EVENT_TRACKING.md
+  s_cdd6146614a410::t_4f22bb1a48641b 364,399
+index.html
+  s_cdd6146614a410::t_5fbcd34479ef09 57
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "65faaa89a17111e58dac6a6e51274619a55b0387",
+  "prompts": {},
+  "sessions": {
+    "s_cdd6146614a410": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "1349fa63-a28f-417e-94a1-9259d903d8f9",
+        "model": "claude-sonnet-5-5"
+      },
+      "human_author": "Devendra Pratap <dps.manit@gmail.com>"
+    }
+  }
+}
